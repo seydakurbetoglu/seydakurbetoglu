@@ -13,16 +13,19 @@ I enjoy building backend systems and applying AI to real problems, from computer
 
 ## 🚀 Featured Projects
 
-- **Turkish Contract Analysis (Graduation Project):** OCR + Transformer pipeline that extracts information from Turkish contract images, generates summaries with mT5 and mBART, and selects the best summary with a DQN. Streamlit web interface.
-- **GeoTask:** AI-powered, location-aware smart task reminder. ASP.NET Core, PostgreSQL, ML.NET with a Gemini fallback, React + TypeScript frontend. (Internship project)
-- **OCR + mBART Turkish Text Summarization:** End-to-end system that reads printed Turkish text from photos (OpenCV preprocessing, Tesseract OCR, text cleaning) and summarizes it with an mBART model fine-tuned on Turkish Wikipedia summaries. 
-- **Food Recognition with CNN:** 101-class food image classifier with a Tkinter GUI. (Internship project)
-- **Cat vs Dog Classification:** AlexNet, SqueezeNet and ANN comparison in MATLAB (AlexNet reached 96.68% accuracy).
-- **House Price Prediction:** LightGBM + Ridge ensemble for the Kaggle "House Prices" competition.
-- **Medical Data Encryption:** Hybrid AES-256 + RSA-2048 encryption with digital signatures (Python).
-- **Seasonal Food Guide:** Mobile app built with HTML/CSS/JS inside an Android WebView.
-- **Market Automation System:** ASP.NET Core Web API, PostgreSQL, UML-based design (team project).
+- **[Turkish Contract Analysis](https://github.com/seydakurbetoglu/turkish-contract-ocr-summarizer) (graduation project):** OCR + Transformer pipeline that extracts information from Turkish contract images, generates summaries with mT5 and mBART, and selects one with a DQN. Streamlit web interface. Built and evaluated on a synthetic dataset.
+- **[GeoTask](https://github.com/seydakurbetoglu/geotask):** AI-powered, location-aware smart task reminder. ASP.NET Core, PostgreSQL, ML.NET with a Gemini fallback, React + TypeScript frontend. (Internship project)
+- **[OCR + mBART Turkish Text Summarization](https://github.com/seydakurbetoglu/turkish-ocr-text-summarizer):** Reads printed Turkish text from photos (OpenCV preprocessing, Tesseract OCR, text cleaning) and summarizes it with an mBART model fine-tuned on Turkish Wikipedia summaries. (Course project)
+- **[Food Recognition with CNN](https://github.com/seydakurbetoglu/food-recognition-cnn):** 101-class (Food-101) image classifier with a Tkinter GUI. (Internship project)
+- **[House Price Prediction](https://github.com/seydakurbetoglu/house-price-prediction):** LightGBM + Ridge blend for the Kaggle "House Prices" competition, with 5-fold CV RMSLE of about 0.115. (Team project)
+- **[Secure Medical Records](https://github.com/seydakurbetoglu/secure-medical-records-aes-rsa):** Hybrid AES-256 + RSA-2048 encryption with digital signatures, in Python. (Course project)
+- **[Seasonal Food Guide](https://github.com/seydakurbetoglu/seasonal-food-guide):** Seasonal fruit, vegetable and fish guide for Turkey, built with HTML/CSS/JS inside an Android WebView.
 - **[HavaDurumum](https://github.com/seydakurbetoglu/HavaDurumum):** Android weather app built with Kotlin and Jetpack Compose.
+
+## 📚 Other coursework (not on GitHub)
+
+- **Cat vs Dog Classification:** AlexNet, SqueezeNet and ANN comparison in MATLAB (AlexNet reached 96.68% accuracy).
+- **Market Automation System:** ASP.NET Core Web API, PostgreSQL, UML-based design (team project).
 
 ## 💼 Experience
 
