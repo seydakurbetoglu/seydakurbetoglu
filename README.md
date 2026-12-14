@@ -21,10 +21,10 @@ I enjoy building backend systems and applying AI to real problems, from computer
 - **[Secure Medical Records](https://github.com/seydakurbetoglu/secure-medical-records-aes-rsa):** Hybrid AES-256 + RSA-2048 encryption with digital signatures, in Python. (Course project)
 - **[Seasonal Food Guide](https://github.com/seydakurbetoglu/seasonal-food-guide):** Seasonal fruit, vegetable and fish guide for Turkey, built with HTML/CSS/JS inside an Android WebView.
 - **[HavaDurumum](https://github.com/seydakurbetoglu/HavaDurumum):** Android weather app built with Kotlin and Jetpack Compose.
+- **[Cat vs Dog Classification](https://github.com/seydakurbetoglu/cat-dog-classification-matlab):** AlexNet and SqueezeNet transfer learning compared with a plain neural network in MATLAB (AlexNet: 96.68% validation accuracy), plus a small GUI. (Course project)
 
 ## 📚 Other coursework (not on GitHub)
 
-- **Cat vs Dog Classification:** AlexNet, SqueezeNet and ANN comparison in MATLAB (AlexNet reached 96.68% accuracy).
 - **Market Automation System:** ASP.NET Core Web API, PostgreSQL, UML-based design (team project).
 
 ## 💼 Experience
