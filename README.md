@@ -26,6 +26,7 @@ I enjoy building backend systems and applying AI to real problems, from computer
 ## 📚 Other coursework (not on GitHub)
 
 - **Market Automation System:** ASP.NET Core Web API, PostgreSQL, UML-based design (team project).
+- **Signal Filtering (MATLAB):** Butterworth low-pass filtering of a noisy 50 Hz sine, with time-domain and spectrum analysis. (Course project)
 
 ## 💼 Experience
 
